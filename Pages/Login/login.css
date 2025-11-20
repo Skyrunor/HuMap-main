@@ -37,7 +37,7 @@ body {
 
 .IlustracãoPrincipal {
   width: 100%;
-  background: #005cb9;
+  background: #005bb5;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -62,7 +62,7 @@ input {
 }
 
 button {
-  background: #1d7ce9;
+  background:  #005bb5;
   padding: 12px 15px;
   border-radius: 20px;
   border: none;

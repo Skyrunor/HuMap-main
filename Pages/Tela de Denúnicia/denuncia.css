@@ -15,7 +15,7 @@ button,
 
 /* Navbar */
 .navbar {
-  background-color: #0d6efd;
+  background-color: #005bb5;
 }
 
 .navbar-brand, .nav-link, .form-control {
@@ -48,7 +48,7 @@ button,
 
 /* Botões */
 .btn-primary {
-  background-color: #0d6efd;
+  background-color: #005bb5;
   border: none;
   border-radius: 20px;
 }
@@ -119,7 +119,7 @@ button,
 }
 
 .navbar {
-  background-color: #0d6efd;
+  background-color: #005bb5;
 }
 
 .navbar-brand, .nav-link, .form-control {
@@ -152,7 +152,7 @@ button,
 
 /* Botões e inputs */
 .btn-primary {
-  background-color: #0d6efd;
+  background-color: #005bb5;
   border: none;
   border-radius: 20px;
 }
